@@ -1,0 +1,62 @@
+<svg width="1200" height="300" viewBox="0 0 1200 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="gov-docs-kr — 한국 공공기관 문서 작성 AI 스킬">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1f3a"/>
+      <stop offset="55%" stop-color="#102a52"/>
+      <stop offset="100%" stop-color="#0d3b66"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5eead4"/>
+      <stop offset="100%" stop-color="#60a5fa"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="300" rx="16" fill="url(#bg)"/>
+
+  <!-- subtle grid pattern -->
+  <g stroke="#ffffff" stroke-opacity="0.04">
+    <path d="M0 75 H1200 M0 150 H1200 M0 225 H1200"/>
+    <path d="M300 0 V300 M600 0 V300 M900 0 V300"/>
+  </g>
+
+  <!-- document stack icon -->
+  <g transform="translate(84,72)">
+    <rect x="14" y="10" width="112" height="146" rx="10" fill="#1e3a5f" stroke="#3b5f8a" stroke-width="2"/>
+    <rect x="0" y="0" width="112" height="146" rx="10" fill="#f8fafc"/>
+    <rect x="16" y="22" width="56" height="10" rx="5" fill="#0d3b66"/>
+    <rect x="16" y="46" width="80" height="7" rx="3.5" fill="#94a3b8"/>
+    <rect x="16" y="62" width="72" height="7" rx="3.5" fill="#94a3b8"/>
+    <rect x="16" y="78" width="80" height="7" rx="3.5" fill="#94a3b8"/>
+    <rect x="16" y="102" width="64" height="8" rx="4" fill="url(#accent)"/>
+    <rect x="16" y="120" width="44" height="8" rx="4" fill="url(#accent)" opacity="0.6"/>
+    <!-- check mark badge -->
+    <circle cx="104" cy="128" r="22" fill="#0d9488"/>
+    <path d="M93 128 l8 8 l14 -16" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- title -->
+  <g font-family="Pretendard, 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif">
+    <text x="268" y="118" font-size="54" font-weight="800" fill="#f8fafc" letter-spacing="-1">gov-docs-kr</text>
+    <text x="268" y="164" font-size="27" font-weight="600" fill="#c7dcf5">한국 공공기관 문서 작성 AI 스킬</text>
+
+    <!-- feature chips -->
+    <g font-size="19" font-weight="600">
+      <rect x="268" y="192" width="118" height="40" rx="20" fill="#ffffff" fill-opacity="0.08" stroke="#5eead4" stroke-opacity="0.55"/>
+      <text x="327" y="218" text-anchor="middle" fill="#a7f3d0">말씀자료</text>
+      <rect x="398" y="192" width="102" height="40" rx="20" fill="#ffffff" fill-opacity="0.08" stroke="#60a5fa" stroke-opacity="0.55"/>
+      <text x="449" y="218" text-anchor="middle" fill="#bfdbfe">보고서</text>
+      <rect x="512" y="192" width="118" height="40" rx="20" fill="#ffffff" fill-opacity="0.08" stroke="#fbbf24" stroke-opacity="0.55"/>
+      <text x="571" y="218" text-anchor="middle" fill="#fde68a">보도자료</text>
+      <rect x="642" y="192" width="150" height="40" rx="20" fill="#ffffff" fill-opacity="0.08" stroke="#f472b6" stroke-opacity="0.5"/>
+      <text x="717" y="218" text-anchor="middle" fill="#fbcfe8">문장 다듬기</text>
+    </g>
+
+    <!-- right side tagline -->
+    <text x="1116" y="96" text-anchor="end" font-size="20" font-weight="600" fill="#7fa8d9">작품이 아니라,</text>
+    <text x="1116" y="124" text-anchor="end" font-size="20" font-weight="700" fill="#e2e8f0">수요자 맞춤형 제품.</text>
+    <text x="1116" y="226" text-anchor="end" font-size="17" fill="#7fa8d9">초안 · 검토 · 윤문 — 원문 → 수정안 제안형</text>
+  </g>
+
+  <!-- bottom accent line -->
+  <rect x="0" y="292" width="1200" height="8" rx="4" fill="url(#accent)"/>
+</svg>
