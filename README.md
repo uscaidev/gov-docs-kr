@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/epoko77-ai/gov-docs-kr/stargazers"><img src="https://img.shields.io/github/stars/epoko77-ai/gov-docs-kr?style=for-the-badge&logo=github&color=f5c518" alt="GitHub Stars"></a>
+  <a href="https://github.com/uscaidev/gov-docs-kr/stargazers"><img src="https://img.shields.io/github/stars/uscaidev/gov-docs-kr?style=for-the-badge&logo=github&color=f5c518" alt="GitHub Stars"></a>
   <img src="https://img.shields.io/badge/version-1.0.0-blue?style=for-the-badge" alt="Version">
   <img src="https://img.shields.io/badge/lang-한국어-0d3b66?style=for-the-badge" alt="Korean">
   <img src="https://img.shields.io/badge/platform-Claude%20Code-d97706?style=for-the-badge" alt="Claude Code">
@@ -55,14 +55,14 @@ gov-docs-kr은 공공기관 실무 문서 작성 노하우를 AI가 소비할 �
 **2. Claude Code 플러그인 마켓플레이스**
 
 ```
-/plugin marketplace add epoko77-ai/gov-docs-kr
+/plugin marketplace add uscaidev/gov-docs-kr
 /plugin install gov-docs-core@gov-docs-kr
 ```
 
 **3. 또는 로컬 설치**
 
 ```bash
-git clone https://github.com/epoko77-ai/gov-docs-kr.git
+git clone https://github.com/uscaidev/gov-docs-kr.git
 ```
 
 클론 후 `plugins/gov-docs-core/skills/gov-docs-core/`를 Claude Code 스킬 경로에 복사합니다.
