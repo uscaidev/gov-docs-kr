@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/uscaidev/gov-docs-kr/stargazers"><img src="https://img.shields.io/github/stars/uscaidev/gov-docs-kr?style=for-the-badge&logo=github&color=f5c518" alt="GitHub Stars"></a>
-  <img src="https://img.shields.io/badge/version-1.0.0-blue?style=for-the-badge" alt="Version">
+  <img src="https://img.shields.io/badge/version-1.0.1-blue?style=for-the-badge" alt="Version">
   <img src="https://img.shields.io/badge/lang-한국어-0d3b66?style=for-the-badge" alt="Korean">
   <img src="https://img.shields.io/badge/platform-Claude%20Code-d97706?style=for-the-badge" alt="Claude Code">
 </p>
@@ -58,6 +58,14 @@ gov-docs-kr은 공공기관 실무 문서 작성 노하우를 AI가 소비할 �
 /plugin marketplace add uscaidev/gov-docs-kr
 /plugin install gov-docs-core@gov-docs-kr
 ```
+
+**2-1. (선택) AI 티 윤문 전문 스킬 함께 설치**
+
+```
+/plugin install humanize-korean@gov-docs-kr
+```
+
+`humanize-korean`은 epoko77-ai 님이 만들고 있는 [im-not-ai](https://github.com/epoko77-ai/im-not-ai)(MIT 라이선스)입니다. 이 저장소에 복사본을 두지 않고 원저장소를 직접 가리키므로, 설치하거나 `/plugin marketplace update gov-docs-kr`로 갱신할 때 원작자의 최신판을 받아옵니다. 문서 전체를 깊게 윤문할 때 쓰고, 초안 마무리 단계의 가벼운 윤문은 `gov-docs-core`가 자체 규칙(`style-polish.md`)으로 처리합니다.
 
 **3. 또는 로컬 설치**
 
@@ -117,6 +125,7 @@ gov-docs-kr/
 
 ## 🔬 버전
 
+- **v1.0.1** (2026-12) — 마켓플레이스에 `humanize-korean`(im-not-ai, epoko77-ai) 추가. 원저장소를 직접 가리켜 항상 최신판을 받아옴.
 - **v1.0.0** (2026-08) — 첫 공개: 보고서·보도자료·검토·다듬기·윤문·의전·자문 7개 기능 상시 배포. 말씀자료 초안 모듈 개별 배포 개시.
 
 ---
