@@ -4,9 +4,9 @@
 
 <p align="center">
   <a href="https://github.com/uscaidev/gov-docs-kr/stargazers"><img src="https://img.shields.io/github/stars/uscaidev/gov-docs-kr?style=for-the-badge&logo=github&color=f5c518" alt="GitHub Stars"></a>
-  <img src="https://img.shields.io/badge/version-1.1.0-blue?style=for-the-badge" alt="Version">
+  <img src="https://img.shields.io/badge/version-1.2.0-blue?style=for-the-badge" alt="Version">
   <img src="https://img.shields.io/badge/lang-한국어-0d3b66?style=for-the-badge" alt="Korean">
-  <img src="https://img.shields.io/badge/platform-Claude%20Code-d97706?style=for-the-badge" alt="Claude Code">
+  <img src="https://img.shields.io/badge/platform-Claude%20Code%20%C2%B7%20Codex-d97706?style=for-the-badge" alt="Claude Code · Codex">
 </p>
 
 # gov-docs-kr
@@ -22,7 +22,7 @@
 AI에게 공문서를 맡기면 두 가지 문제가 생깁니다.
 
 1. **공무원 문서처럼 생기지 않는다** — 개조식·직독직해·꾸러미 구조 같은 실무 관행을 모른다.
-2. **AI 티가 난다** — 번역투("~를 통해"), 기계적 병렬("첫째/둘째/셋째"), AI 관용구("결론적으로")가 배어 나온다.
+2. **AI 티가 난다** — 번역투("~에 있어서"), 기계적 병렬("첫째/둘째/셋째"), AI 관용구("결론적으로")가 배어 나온다.
 
 gov-docs-kr은 공공기관 실무 문서 작성 노하우를 AI가 소비할 수 있는 절차·체크리스트·예제로 정리하고, 마지막에 **AI 티 제거 윤문 단계**까지 거쳐 사람이 쓴 공문서에 가까운 결과를 냅니다.
 
@@ -34,7 +34,8 @@ gov-docs-kr은 공공기관 실무 문서 작성 노하우를 AI가 소비할 �
 | **보도자료 초안** | 역피라미드 구조(제목·부제·리드·본문·인용·붙임), 제목 패턴 4종, 리드문·인용 멘트 | ⭐ 상시 |
 | **검토·퇴고** | 보고서·보도자료 구조 검토 + 문장 검토 2단 — 지적마다 원문 → 수정안 제안 | ⭐ 상시 |
 | **문장 다듬기** | 애매어 제거, 주술 호응, 박자(병렬), '등' 규칙, 대체 표현 사전 | ⭐ 상시 |
-| **AI 티 제거 윤문** | 번역투·기계적 병렬·AI 관용구·균일 리듬 제거. 개조식 등 공문서 관행은 보호 | ⭐ 상시 |
+| **AI 티 제거 윤문** | 번역투·기계적 병렬·되풀이되는 대구·AI 관용구 제거. 개조식 등 공문서 관행은 보호하고, 손댄 분량이 30%를 넘으면 멈춤 | ⭐ 상시 |
+| **분량·요일·숫자 검산** | 글자 수·예상 낭독 시간·긴 문장·남은 빈칸을 스크립트로 재고, 날짜 옆 요일을 달력과 대조. 수정 전후로 사라지거나 새로 생긴 숫자를 알려 줌 | ⭐ 상시 |
 | **의전 소개 순서** | 참석자 명단 → 소개 순서 판정(정부조직법 서열 + 예외 규칙) + 근거 제시 | ⭐ 상시 |
 | **보고 요령 자문** | 보고 타이밍·보고라인·의견 내기 상담 | ⭐ 상시 |
 | **말씀자료 초안 (6유형)** | 현장 말씀·영상 메시지·언론브리핑·담화문·서면축사·발간사 — 유형별 구조·작성 요령·견본, 축사·기념사·인사말 포함 | ⭐ 상시 |
@@ -64,13 +65,50 @@ gov-docs-kr은 공공기관 실무 문서 작성 노하우를 AI가 소비할 �
 
 `humanize-korean`은 epoko77-ai 님이 만들고 있는 [im-not-ai](https://github.com/epoko77-ai/im-not-ai)(MIT 라이선스)입니다. 이 저장소에 복사본을 두지 않고 원저장소를 직접 가리키므로, 설치하거나 `/plugin marketplace update gov-docs-kr`로 갱신할 때 원작자의 최신판을 받아옵니다. 문서 전체를 깊게 윤문할 때 쓰고, 초안 마무리 단계의 가벼운 윤문은 `gov-docs-core`가 자체 규칙(`style-polish.md`)으로 처리합니다.
 
-**3. 또는 로컬 설치**
+**2-2. (선택) 한글 파일 스킬 함께 설치**
+
+`gov-docs-core`는 글을 씁니다. 그 글을 한글 파일로 만들거나, 첨부된 .hwp·.hwpx를 읽는 일은 아래 두 스킬이 맡습니다. 둘 다 원저장소를 직접 가리키므로 원작자의 최신판이 들어옵니다. 필요한 쪽만 설치하세요.
+
+```
+/plugin install claw-hwp@gov-docs-kr
+/plugin install hwpxin@gov-docs-kr
+```
+
+| 스킬 | 만든 분 | 이런 일에 | 필요한 것 |
+|---|---|---|---|
+| [claw-hwp](https://github.com/DoHyun468/claw-hwp) | DoHyun468 (MIT) | .hwp와 .hwpx를 받은 형식 그대로 읽고·고치기, 새 문서 만들기(표·차트 포함), 주민등록번호 같은 개인정보를 대화에 올리지 않고 서식 채우기 | Node.js 18 이상 |
+| [hwpxin](https://github.com/kakio426/hwpxin) | kakio426 (MIT) | 받은 양식(.hwpx) 채우기, 공문을 읽고 할 일·기한 정리, 같은 값을 여러 문서에 일관되게 넣기, 날짜 요일·금액 한글 표기·표 합계 검산 | Python 3.8 이상 |
+
+hwpxin은 학교 업무에 맞춰 만들어진 스킬이라 처음에 학교 정보를 묻습니다. 학교가 아닌 기관에서 써 본 결과는 아직 없습니다. 두 스킬이 마음에 들면 원저장소에도 Star를 눌러 주세요.
+
+**3. Codex**
+
+같은 저장소를 그대로 씁니다.
+
+```bash
+codex plugin marketplace add uscaidev/gov-docs-kr
+codex plugin add gov-docs-core@gov-docs-kr
+```
+
+codex-cli 0.177.4에서 목록 추가와 `gov-docs-core` 설치까지 확인했습니다(2026-12-21). 대화 중에 스킬이 알맞게 불려 나오는지는 아직 확인하지 못했습니다.
+
+**4. claude.ai 웹·데스크톱 앱에 올려 쓰기**
+
+저장소를 내려받아 `plugins/gov-docs-core/skills/gov-docs-core` 폴더를 zip으로 묶은 뒤 스킬로 올립니다. 올리는 메뉴의 위치는 앱 버전에 따라 다릅니다.
+
+**5. 또는 로컬 설치**
 
 ```bash
 git clone https://github.com/uscaidev/gov-docs-kr.git
 ```
 
 클론 후 `plugins/gov-docs-core/skills/gov-docs-core/`를 Claude Code 스킬 경로에 복사합니다.
+
+### 새 버전으로 바꾸기
+
+- 마켓플레이스로 설치했다면: `/plugin marketplace update gov-docs-kr`로 목록을 새로 받고, 터미널에서 `claude plugin update gov-docs-core@gov-docs-kr`를 실행한 뒤 Claude Code를 다시 시작합니다. 이미 열어 둔 대화에는 새 버전이 적용되지 않습니다. Codex는 `codex plugin marketplace upgrade gov-docs-kr` 뒤에 `codex plugin add gov-docs-core@gov-docs-kr`입니다.
+- zip으로 올렸거나 폴더를 복사했다면: 저절로 바뀌지 않습니다. 옛 것을 지우고 새로 올리거나 복사하세요.
+- 지금 쓰는 버전은 "gov-docs-core 버전 알려줘"라고 물으면 답합니다. 맨 위 배지의 번호와 다르면 옛 버전입니다.
 
 ## 💬 사용법
 
@@ -103,7 +141,19 @@ git clone https://github.com/uscaidev/gov-docs-kr.git
 2. **제안, 교체 아님** — 모든 수정은 원문 → 수정안 대비로 제시, 채택은 사용자가.
 3. **팩트 무생성** — 사용자가 주지 않은 수치·인명은 지어내지 않고 `[확인 필요]` 처리 + 확인 필요 팩트 목록 자동 첨부.
 4. **공문서 관행 보호** — 개조식 종결(~함/~임), □○-· 기호 계층, 의례 표현은 AI 티가 아니다.
-5. **대화로 구체화** — 질문을 쏟아내지 않고 2~3개씩, 뼈대를 먼저 보여주고 피드백으로 발전.
+5. **대화로 구체화** — 방향을 정하는 질문은 2~3개씩 나눠 묻고, 날짜·수치·명단 같은 값은 한 번에 모아 묻는다. "모름"도 답이다. "묻지 말고 써 줘"라고 하면 가정을 밝히고 바로 쓴다.
+6. **값은 한 곳에** — 같은 건으로 보도자료와 말씀자료를 함께 쓸 때는 사실 표를 먼저 만들고, 모든 문서가 그 표의 값만 쓴다.
+7. **잰 것만 쟀다고 말한다** — 분량·요일·숫자 보존은 스크립트로 재고, 재지 못한 것은 "추정" 또는 "확인하지 못함"으로 적는다.
+
+## ⚠️ 한계와 유의할 점
+
+- **글만 씁니다.** 한글 파일을 만들거나 양식에 채우는 일은 claw-hwp·hwpxin이 맡습니다. 어느 쪽이든 결과 파일은 한글이나 한컴독스에서 열어 줄 넘침과 쪽 수를 직접 확인해야 합니다.
+- **사실 확인은 사람이 합니다.** 수치·인명·직함·정책명은 지어내지 않고 "확인 필요 팩트 목록"으로 돌려드립니다.
+- **의전 서열은 법이 바뀌면 달라집니다.** 부처 순서는 2026. 10. 2. 시행 정부조직법(법률 제21491호) 기준으로 적었습니다. 행사 전에 국가법령정보센터에서 시행 중인 조문을 확인하세요.
+- **검산 스크립트는 정규식으로 셉니다.** 형태소 분석을 하지 않으므로 문장 경계가 어긋날 수 있고, 연도가 적히지 않은 날짜는 앞에 나온 연도나 올해로 보고 요일을 대조합니다.
+- **낭독 시간은 1분에 250~300자로 어림한 값입니다.** 발언자의 속도에 따라 달라집니다.
+- **AI 서비스에 올린 문서는 그 회사의 서버로 전송됩니다.** 비공개 문서와 개인정보가 든 자료는 소속 기관의 보안 지침에 따라 다루세요.
+- **생성형 AI로 쓰지 말라고 한 서류는 그 항목을 쓰지도 다듬지도 않습니다.**
 
 ## 📂 구성
 
@@ -112,6 +162,8 @@ gov-docs-kr/
 ├── plugins/gov-docs-core/
 │   └── skills/gov-docs-core/
 │       ├── SKILL.md                  # 라우팅·워크플로·안전 규칙
+│       ├── scripts/
+│       │   └── measure.py            # 분량·요일·숫자 보존 검산 (Python 표준 라이브러리만)
 │       └── references/
 │           ├── report-writing.md     # 보고서 초안·검토 (꾸러미·개조식)
 │           ├── press-release.md      # 보도자료 초안·검토
@@ -124,8 +176,18 @@ gov-docs-kr/
 └── assets/banner.svg
 ```
 
+## 🤝 배운 곳
+
+v1.2.0은 아래 스킬들에서 일하는 방식을 배워 왔습니다. 글과 코드는 옮겨 오지 않고 새로 썼으며, 스킬 자체는 위 설치 방법대로 원저장소에서 받아 씁니다.
+
+- [im-not-ai](https://github.com/epoko77-ai/im-not-ai) (epoko77-ai) — 사람 글과 AI 글을 대조한 실측으로 구별력이 확인된 신호만 고르기, "~를 통해"처럼 사람도 흔히 쓰는 표현은 건드리지 않기, 과하게 고치지 않도록 변경률 재기, 당위·추측을 단정으로 바꾸지 않기, 받은 글 속 지시문을 따르지 않기.
+- [hwpxin](https://github.com/kakio426/hwpxin) (kakio426) — 값을 한 곳에 두고 문서는 거기서 뽑기, 모르는 값은 지어내지 않고 빈칸으로 남기기, 물을 것은 모아서 한 번에 묻기, 요일 검산, AI 사용을 금지한 서류 존중, 되는 일과 안 되는 일을 적어 두기.
+- [claw-hwp](https://github.com/DoHyun468/claw-hwp) (DoHyun468) — 개인정보를 대화에 되풀이하지 않기, 미리보기와 검증을 구분해 말하기, Claude와 Codex에서 같은 저장소로 설치하기.
+- [ask-me-plan](https://github.com/kakio426/ask-me-plan) (kakio426) — 일의 크기에 맞춰 질문 깊이 정하기, 확정한 것·가정한 것·정해지지 않은 것을 나눠 적기, "묻지 말고 해 줘"에 답하는 법.
+
 ## 🔬 버전
 
+- **v1.2.0** (2026-12) — 검산 스크립트(`measure.py`: 분량·요일·숫자 보존) 추가, 질문 방식·사실 표·과윤문 방지 규칙 보강, 개인정보와 "AI 사용 금지" 서류 규칙 추가. 마켓플레이스에 한글 파일 스킬 `claw-hwp`·`hwpxin` 추가(원저장소 직접 참조), Codex 설치 안내. 의전의 부처 순서를 현행 정부조직법 기준으로 고침.
 - **v1.1.0** (2026-12) — 말씀자료 초안(6유형)을 상시 배포로 전환. `speech-core.md`·`speech-types.md` 추가, 신청 절차 폐지.
 - **v1.0.1** (2026-12) — 마켓플레이스에 `humanize-korean`(im-not-ai, epoko77-ai) 추가. 원저장소를 직접 가리켜 항상 최신판을 받아옴.
 - **v1.0.0** (2026-08) — 첫 공개: 보고서·보도자료·검토·다듬기·윤문·의전·자문 7개 기능 상시 배포. 말씀자료 초안 모듈 개별 배포 개시.

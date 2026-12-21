@@ -4,14 +4,14 @@
     "name": "uscaidev"
   },
   "metadata": {
-    "description": "한국 공공기관 문서 작성 AI 스킬 — 보고서·보도자료·말씀자료 초안, 검토·퇴고, 문장 다듬기, AI 티 윤문, 의전, 보고 자문 (전 기능 무상 배포)",
-    "version": "1.1.0"
+    "description": "한국 공공기관 문서 작성 AI 스킬 — 보고서·보도자료·말씀자료 초안, 검토·퇴고, 문장 다듬기, AI 티 윤문, 의전, 보고 자문 (전 기능 무상 배포). 함께 쓰는 윤문·한글 파일 스킬은 원저장소에서 받아옵니다.",
+    "version": "1.2.0"
   },
   "plugins": [
     {
       "name": "gov-docs-core",
       "source": "./plugins/gov-docs-core",
-      "description": "보고서·보도자료·말씀자료(6유형) 초안 + 검토·퇴고 + 문장 다듬기 + AI 티 제거 윤문 + 의전 소개 순서 + 보고 자문. 원문 → 수정안 제안형."
+      "description": "보고서·보도자료·말씀자료(6유형) 초안 + 검토·퇴고 + 문장 다듬기 + AI 티 제거 윤문 + 의전 소개 순서 + 보고 자문. 원문 → 수정안 제안형. 분량·요일·숫자 보존을 스크립트로 검산."
     },
     {
       "name": "humanize-korean",
@@ -24,6 +24,36 @@
         "name": "epoko77-ai"
       },
       "homepage": "https://github.com/epoko77-ai/im-not-ai",
+      "license": "MIT"
+    },
+    {
+      "name": "claw-hwp",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/DoHyun468/claw-hwp.git",
+        "path": "plugins/claw-hwp",
+        "ref": "main"
+      },
+      "description": "한글 문서(.hwp·.hwpx)를 한컴오피스 없이 읽고·만들고·고치는 스킬 (claw-hwp, 제작 DoHyun468, MIT). 원저장소에서 직접 받아오므로 설치·업데이트 때마다 최신판이 들어옵니다.",
+      "author": {
+        "name": "DoHyun468"
+      },
+      "homepage": "https://github.com/DoHyun468/claw-hwp",
+      "license": "MIT"
+    },
+    {
+      "name": "hwpxin",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/kakio426/hwpxin.git",
+        "path": "plugins/hwpxin",
+        "ref": "main"
+      },
+      "description": "받은 한글 양식(.hwpx)을 채우고, 공문을 읽어 할 일을 정리하고, 날짜 요일·금액 표기·합계를 검산하는 스킬 (hwpxin, 제작 kakio426, MIT). 원저장소에서 직접 받아오므로 설치·업데이트 때마다 최신판이 들어옵니다.",
+      "author": {
+        "name": "kakio426"
+      },
+      "homepage": "https://github.com/kakio426/hwpxin",
       "license": "MIT"
     }
   ]
