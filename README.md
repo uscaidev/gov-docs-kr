@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/uscaidev/gov-docs-kr/stargazers"><img src="https://img.shields.io/github/stars/uscaidev/gov-docs-kr?style=for-the-badge&logo=github&color=f5c518" alt="GitHub Stars"></a>
-  <img src="https://img.shields.io/badge/version-1.0.1-blue?style=for-the-badge" alt="Version">
+  <img src="https://img.shields.io/badge/version-1.1.0-blue?style=for-the-badge" alt="Version">
   <img src="https://img.shields.io/badge/lang-한국어-0d3b66?style=for-the-badge" alt="Korean">
   <img src="https://img.shields.io/badge/platform-Claude%20Code-d97706?style=for-the-badge" alt="Claude Code">
 </p>
@@ -37,18 +37,15 @@ gov-docs-kr은 공공기관 실무 문서 작성 노하우를 AI가 소비할 �
 | **AI 티 제거 윤문** | 번역투·기계적 병렬·AI 관용구·균일 리듬 제거. 개조식 등 공문서 관행은 보호 | ⭐ 상시 |
 | **의전 소개 순서** | 참석자 명단 → 소개 순서 판정(정부조직법 서열 + 예외 규칙) + 근거 제시 | ⭐ 상시 |
 | **보고 요령 자문** | 보고 타이밍·보고라인·의견 내기 상담 | ⭐ 상시 |
-| **말씀자료 초안 (6유형)** | 현장 말씀·영상 메시지·언론브리핑·담화문·서면축사·발간사 — 유형별 구조·실례·견본, 축사·기념사·인사말 포함 | 📮 **개별 배포** |
+| **말씀자료 초안 (6유형)** | 현장 말씀·영상 메시지·언론브리핑·담화문·서면축사·발간사 — 유형별 구조·작성 요령·견본, 축사·기념사·인사말 포함 | ⭐ 상시 |
 
 ## 🧭 배포 정책
 
-거의 모든 기능을 무상으로 배포합니다. 단 하나의 예외가 **말씀자료 초안**입니다.
+모든 기능을 이 저장소에서 무상으로 배포합니다. v1.1.0부터 **말씀자료 초안**도 신청 없이 바로 쓸 수 있습니다.
 
-- ⭐ **상시·수시 배포 (이 저장소)**: 위 표의 무상 기능 전부. **사용 전 이 저장소에 Star(⭐)를 눌러 주세요** — 상시 배포판의 이용 조건이자, 유지·개선의 동력입니다.
-- 📮 **개별 배포 — 말씀자료 초안**: 참조 분량이 스킬 전체의 40%에 달하고 유형 각론·견본 전문까지 로드해 가장 많은 토큰을 쓰는 기능이라, **의성군청으로 연락 주시면 개별 제공**합니다.
-  - 신청: [말씀자료 모듈 신청 이슈 열기](../../issues/new?template=full-edition-request.md) 또는 의성군청 **AI 데이터팀 datahj@kroea.kr**
-  - 신청 시 GitHub 계정의 Star 여부를 확인합니다 — 꼭 눌러주세용~~ ㅎㅎ ⭐
+- ⭐ **사용 전 이 저장소에 Star(⭐)를 눌러 주세요** — 유지·개선의 동력입니다. 꼭 눌러주세용~~ ㅎㅎ
 
-## 🚀 설치 (상시 배포판)
+## 🚀 설치
 
 **1. 먼저 ⭐ Star를 눌러 주세요** (우측 상단)
 
@@ -88,6 +85,10 @@ git clone https://github.com/uscaidev/gov-docs-kr.git
 ```
 
 ```
+다음 주 금요일 ○○복지관 준공식 군수님 축사 초안 써줘. 3분 분량.
+```
+
+```
 이 문장 공문서답게 다듬어줘: "다각도의 교육과정 개발 운영으로 민원 역량을 획기적으로 강화"
 ```
 
@@ -104,7 +105,7 @@ git clone https://github.com/uscaidev/gov-docs-kr.git
 4. **공문서 관행 보호** — 개조식 종결(~함/~임), □○-· 기호 계층, 의례 표현은 AI 티가 아니다.
 5. **대화로 구체화** — 질문을 쏟아내지 않고 2~3개씩, 뼈대를 먼저 보여주고 피드백으로 발전.
 
-## 📂 구성 (상시 배포판)
+## 📂 구성
 
 ```
 gov-docs-kr/
@@ -114,6 +115,8 @@ gov-docs-kr/
 │       └── references/
 │           ├── report-writing.md     # 보고서 초안·검토 (꾸러미·개조식)
 │           ├── press-release.md      # 보도자료 초안·검토
+│           ├── speech-core.md        # 말씀자료 공통 워크플로·원칙
+│           ├── speech-types.md       # 말씀자료 6유형 각론·견본
 │           ├── protocol-order.md     # 의전 소개 순서 판정
 │           ├── report-consulting.md  # 보고 요령 자문
 │           ├── common-style.md       # 문장 규칙 + 대체 표현 사전
@@ -121,10 +124,9 @@ gov-docs-kr/
 └── assets/banner.svg
 ```
 
-개별 배포 모듈(말씀자료)에는 `speech-core.md`(핵심 워크플로) + `speech-types.md`(6유형 각론·견본 전문)가 추가됩니다.
-
 ## 🔬 버전
 
+- **v1.1.0** (2026-12) — 말씀자료 초안(6유형)을 상시 배포로 전환. `speech-core.md`·`speech-types.md` 추가, 신청 절차 폐지.
 - **v1.0.1** (2026-12) — 마켓플레이스에 `humanize-korean`(im-not-ai, epoko77-ai) 추가. 원저장소를 직접 가리켜 항상 최신판을 받아옴.
 - **v1.0.0** (2026-08) — 첫 공개: 보고서·보도자료·검토·다듬기·윤문·의전·자문 7개 기능 상시 배포. 말씀자료 초안 모듈 개별 배포 개시.
 
